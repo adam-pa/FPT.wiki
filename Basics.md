@@ -36,3 +36,13 @@ FPT supports three types of skyboxes: **Studio**, **Sky**, and **HDRI**.
 
 To switch between modes and adjust their properties, go to the "World Controls" tab.
 
+## Post Processing 
+If you want to change the exposure or gamma of your render,<br>
+ navigate to the "Color Management" tab where you can change things like:
+- **Gamma**
+- **Brightness**
+- **Saturation**
+- **Contrast**
+- **Chromatic aberration**
+- **Highlight**
+
