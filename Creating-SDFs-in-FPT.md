@@ -1,4 +1,3 @@
-## Creating SDFs in FPT
 In FPT, you define objects using Signed Distance Functions (SDFs) written in GLSL. <br>
 An SDF calculates the shortest distance between a given point in space and the surface of an object.
 
