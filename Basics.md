@@ -1,0 +1,38 @@
+## Rendering
+To start rendering navigate to the preview window and press **R** on your keyboard.<br>
+If you want to save your render just click the "Save Render!" button, it will save your render into the same folder where FPT is.
+
+## Navigation in the preview
+To rotate your camera use arrow keys or hold the right mouse button, to move around use WASD.
+
+## SDF/Objects
+To create a new object, you need to write an SDF using GLSL code. <br>
+You can find detailed information and examples here: [[Creating SDFs in FPT]]
+
+
+## Camera Settings
+To change your camera setting go to the "Camera Settings" tab where you can change things like:
+- **Field of view**: &nbsp; Adjust the camera's viewing angle.
+- **Depth of field**: &nbsp; Control the focus and background blur.
+- **Camera speed**: &nbsp; Change how fast the camera moves through the scene.
+Also if you want to change your focal point, just click where you want to focus the camera.
+
+## Render Settings
+If you want to change for example the render size or number of bounces, you have to navigate to the "Render Settings" tab.<br>
+Here you can change:
+- **Bounces**: &nbsp; The maximum number of reflections/refractions per light ray.
+- **Marching Steps**: &nbsp; Determines ray intersection accuracy (higher values increase precision).
+- **Normal Epsilon**: &nbsp; Controls the accuracy of surface normals (lower values yield sharper details).
+- **Min Distance**: &nbsp; How close can the ray get to the surface before bouncing 
+- **Max Distance**: &nbsp; The maximum distance a ray travels before hitting the skybox.
+- **Adaptive Marching**: &nbsp; Dynamically optimizes marching steps based on the current bounce.
+- **Max FPS**: &nbsp; Caps the frame rate.
+- **Render Resolution** &nbsp; Sets the render dimensions.
+## Sky Box 
+FPT supports three types of skyboxes: **Studio**, **Sky**, and **HDRI**.
+- **Studio**: &nbsp; Clean, uniform white lighting.
+- **Sky**: &nbsp; A built-in, semi-realistic atmospheric sky model.
+- **HDRI**: &nbsp; Uses a 360°  ```.hdr``` image imported from your computer to provide realistic, image-based lighting.
+
+To switch between modes and adjust their properties, go to the "World Controls" tab.
+
