@@ -15,6 +15,7 @@ To change your camera setting go to the "Camera Settings" tab where you can chan
 - **Field of view**: &nbsp; Adjust the camera's viewing angle.
 - **Depth of field**: &nbsp; Control the focus and background blur.
 - **Camera speed**: &nbsp; Change how fast the camera moves through the scene.
+
 Also if you want to change your focal point, just click where you want to focus the camera.
 
 ## Render Settings
