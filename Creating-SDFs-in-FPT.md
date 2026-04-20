@@ -2,7 +2,7 @@ In FPT, you define objects using Signed Distance Functions (SDFs) written in GLS
 An SDF calculates the shortest distance between a given point in space and the surface of an object.
 
 ### The Basics 
-To create a shape, go to the "sdf" tab and assign a value to the sdf variable. <br>
+To create a shape, go to the "SDF" tab and assign a value to the sdf variable. <br>
 This is calculated based on ```p```, which represents the current position vector. <br>
 An example sphere sdf:
 ```
