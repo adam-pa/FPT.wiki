@@ -16,7 +16,10 @@ float sdSphere(vec3 p, float radius) {
   return length(p) - radius;
 }
 ```
-You can also define surface properties within the sdf tab using the ```material``` struct:
+You can also add a ``` SET[n] ``` to dynamically change your shape using the "SDF settings" tab.
+
+### Materials
+To define surface properties within the sdf tab use ```material``` struct:
 ```
 material.rgb          = vec3(1.0); // Surface color
 material.roughness    = 1.0;       // Surface micro-detail
