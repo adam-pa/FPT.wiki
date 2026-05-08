@@ -92,5 +92,5 @@ material.rgb = ...;
 }
 ```
 All of this works because sdf's give you the closest distance to your shape surface, <br>
-so you can imagine that if we have to sdf's we can just pick the smaller one.
+so you can imagine that if we have two sdf's we can just pick the smaller one.
 
