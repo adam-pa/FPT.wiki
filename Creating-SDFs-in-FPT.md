@@ -63,7 +63,7 @@ float sphere = Sphere(p / scale) * scale;
 sdf = sphere;
 ```
 ### Adding SDF's
-let's say you have to sdf's ```sphere``` and a ```cube``` and you want to combine them,
+let's say you have two sdf's ```sphere``` and a ```cube``` and you want to combine them,
 to do so just min them together:
 ```
 //your sdf's:
