@@ -1,7 +1,7 @@
 In FPT, you define objects using Signed Distance Functions (SDFs) written in GLSL. <br>
 An SDF calculates the shortest distance between a given point in space and the surface of an object.
 
-### The Basics 
+# The Basics 
 To create a shape, go to the "SDF" tab and assign a value to the sdf variable. <br>
 This is calculated based on ```p```, which represents the current position vector. <br>
 An example sphere sdf:
@@ -30,5 +30,36 @@ material.emission     = 0.0;       // Emission intensity
 ```
 
 
-## Sample Scenes
+### Sample Scenes
 You can find .txt files in the `Sample scenes/` directory, that has examples for you to try out, by pasting in to FPT.
+
+# Transforming SDF's 
+
+### Moving SDF's
+let's say you have an sdf function  ```Sphere() ``` and you want to move it to a point ```g```<br>
+you can simply do this:
+```
+//first, define g:
+vec3 g = vec3(...);
+
+//second, subtract it from p in your sdf function:
+float sphere = Sphere(p - g);
+
+//then at the end set sdf equal to sphere to make fpt show your shape:
+sdf = sphere;
+```
+### Scaling SDF's
+if you have an example sdf function ```Sphere() ``` and you want to make the sdf smaller/bigger, <br>
+you can do this:
+
+```
+//first, define your scaling factor:
+float scale = 2.0;
+
+//second, multiply your sdf function output, and divide p by your factor:
+float sphere = Sphere(p / scale) * scale;
+
+//then at the end set sdf equal to sphere to make fpt show your shape:
+sdf = sphere;
+```
+
