@@ -54,7 +54,7 @@ you can do this:
 
 ```
 //first, define your scaling factor:
-float scale = 2.0;
+float scale = ...;
 
 //second, multiply your sdf function output, and divide p by your factor:
 float sphere = Sphere(p / scale) * scale;
@@ -62,4 +62,35 @@ float sphere = Sphere(p / scale) * scale;
 //then at the end set sdf equal to sphere to make fpt show your shape:
 sdf = sphere;
 ```
+### Adding SDF's
+let's say you have to sdf's ```sphere``` and a ```cube``` and you want to combine them,
+to do so just min them together:
+```
+//your sdf's:
+float sphere = ...;
+float cube = ...;
+
+//min
+sdf = min(sphere,cube);
+```
+Or if you want to have separate materials:
+```
+//your sdf's:
+float sphere = ...;
+float cube = ...;
+
+sdf = min(sphere,cube);
+
+//sphere material:
+material.rgb = ...;
+...
+
+if (cube < sphere){
+//cube material:
+material.rgb = ...;
+...
+}
+```
+All of this works because sdf's give you the closest distance to your shape surface, <br>
+so you can imagine that if we have to sdf's we can just pick the smaller one.
 
