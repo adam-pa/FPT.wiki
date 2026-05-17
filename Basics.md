@@ -1,6 +1,6 @@
 ## Rendering
 To start rendering press "Start Rendering".<br>
-If you want to save your render just click the "Save Render!".
+If you want to save your render just click the "Save Render!" button.
 
 ## Navigation in the preview
 To rotate your camera use arrow keys or hold the right mouse button, to move around use WASD.
