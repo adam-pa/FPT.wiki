@@ -29,6 +29,7 @@ Here you can change:
 - **Max Distance**: &nbsp; The maximum distance a ray travels before hitting the skybox.
 - **Adaptive Marching**: &nbsp; Dynamically optimizes marching steps based on the current bounce.
 - **Max FPS**: &nbsp; Caps the frame rate.
+- **Max Samples** &nbsp; limits the amount of samples FPT will render.
 - **Render Resolution** &nbsp; Sets the render dimensions.
 ## Sky Box 
 FPT supports three types of skyboxes: **Studio**, **Sky**, and **HDRI**.
