@@ -4,6 +4,7 @@ If you want to save your render just click the "Save Render!" button.
 
 ## Navigation in the preview
 To rotate your camera use arrow keys or hold the right mouse button, to move around use WASD.
+You can press "shift" to move faster, or "shift + space" to move even faster.
 
 ## SDF/Objects
 To create a new object, you need to write an SDF using GLSL code, <br>
