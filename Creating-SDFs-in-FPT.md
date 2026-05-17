@@ -1,6 +1,10 @@
 In FPT, you define objects using Signed Distance Functions (SDFs) written in GLSL. <br>
 An SDF calculates the shortest distance between a given point in space and the surface of an object.
 
+### Added glsl functions:
+- ```Hsv2rgb(vec3 RGB)```: &nbsp; Takes vec3 that represents HSV and converts it to RGB.
+- ```Smin( float a, float b, float k )```: &nbsp; Smooth min.
+
 # The Basics 
 To create a shape, go to the "SDF" tab and assign a value to the sdf variable. <br>
 This is calculated based on ```p```, which represents the current position vector. <br>
