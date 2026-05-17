@@ -1,12 +1,13 @@
 ## Rendering
-To start rendering navigate to the preview window and press **R** on your keyboard.<br>
-If you want to save your render just click the "Save Render!" button, it will save your render into the same folder where FPT is.
+To start rendering press "Start Rendering".<br>
+If you want to save your render just click the "Save Render!".
 
 ## Navigation in the preview
 To rotate your camera use arrow keys or hold the right mouse button, to move around use WASD.
 
 ## SDF/Objects
-To create a new object, you need to write an SDF using GLSL code. <br>
+To create a new object, you need to write an SDF using GLSL code, <br>
+or use the built in fractals.
 You can find detailed information and examples here: [[Creating SDFs in FPT]]
 
 
