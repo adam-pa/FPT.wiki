@@ -30,8 +30,8 @@ material.emission     = 0.0;       // Emission intensity
 ```
 
 
-### Sample Scenes
-You can find .txt files in the `Sample scenes/` directory, that has examples for you to try out, by pasting in to FPT.
+### Built in fractals
+You can find Built in fractals by clicking the "Fractals" button in the "SDF settings" tab.
 
 # Transforming SDF's 
 
