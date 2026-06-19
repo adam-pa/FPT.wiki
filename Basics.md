@@ -9,7 +9,7 @@ You can press "shift" to move faster, or "shift + space" to move even faster.<br
 ## Fractals
 there are two main way of making fractals in FPT:<br>
 - You can write your own using GLSL: [[Creating SDFs in FPT]]<br>
-- Or use the built in ones and edit them:<br>
+- Or use the built in ones and edit them: [[Fractal creation]]<br>
 
 
 ## Camera Settings
