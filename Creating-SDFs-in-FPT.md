@@ -34,9 +34,6 @@ material.emission     = 0.0;       // Emission intensity
 ```
 
 
-### Built in fractals
-You can find Built in fractals by clicking the "Fractals" button in the "SDF settings" tab.
-
 # Transforming SDF's 
 
 ### Moving SDF's
