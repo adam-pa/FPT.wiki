@@ -3,13 +3,13 @@ To start rendering press "Start Rendering".<br>
 If you want to save your render just click the "Save Render!" button.
 
 ## Navigation in the preview
-To rotate your camera use arrow keys or hold the right mouse button, to move around use WASD.
-You can press "shift" to move faster, or "shift + space" to move even faster.
+To rotate your camera use arrow keys or hold the right mouse button, to move around use WASD.<br>
+You can press "shift" to move faster, or "shift + space" to move even faster.<br>
 
-## SDF/Objects
-To create a new object, you need to write an SDF using GLSL code, <br>
-or use the built in fractals.
-You can find detailed information and examples here: [[Creating SDFs in FPT]]
+## Fractals
+there are two main way of making fractals in FPT:<br>
+- You can write your own using GLSL: [[Creating SDFs in FPT]]<br>
+- Or use the built in ones and edit them:<br>
 
 
 ## Camera Settings
