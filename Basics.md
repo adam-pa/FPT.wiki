@@ -30,8 +30,10 @@ Here you can change:
 - **Max Distance**: &nbsp; The maximum distance a ray travels before hitting the skybox.
 - **Adaptive Marching**: &nbsp; Dynamically optimizes marching steps based on the current bounce.
 - **Max FPS**: &nbsp; Caps the frame rate.
-- **Max Samples** &nbsp; limits the amount of samples FPT will render.
-- **Render Resolution** &nbsp; Sets the render dimensions.
+- **Max Samples**: &nbsp; Limits the amount of path tracing samples.
+- **Max Samples**: &nbsp; limits the amount of samples FPT will render.
+- **Alternative Rendering Method**: &nbsp; Reduces noise at a cost of shadows taking longer to converge 
+- **Render Resolution**" &nbsp; Sets the render dimensions.
 ## Sky Box 
 FPT supports three types of skyboxes: **Studio**, **Sky**, and **HDRI**.
 - **Studio**: &nbsp; Clean, uniform white lighting.
@@ -43,7 +45,7 @@ To switch between modes and adjust their properties, go to the "World Controls" 
 ## Post Processing 
 If you want to change the exposure or gamma of your render,<br>
  navigate to the "Color Management" tab where you can change things like:
-- **Gamma**
+- **Tone Map**
 - **Brightness**
 - **Saturation**
 - **Contrast**
